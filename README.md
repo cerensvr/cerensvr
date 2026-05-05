@@ -15,7 +15,6 @@
 </p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=cerensvr&style=flat-square&color=2563eb">
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Backend%20%7C%20Mobile%20%7C%20Testing-14B8A6?style=flat-square">
   <img alt="Location" src="https://img.shields.io/badge/Location-Istanbul,%20Turkey-0F172A?style=flat-square">
 </p>
