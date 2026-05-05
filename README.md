@@ -1,6 +1,6 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,50:2563EB,100:14B8A6&text=Hi,%20I%27m%20Ceren%20Sivri&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Backend%20%26%20Mobile%20Development%20%7C%20AI-Supported%20Systems&descAlignY=60&descSize=16" alt="Ceren Sivri profile header">
-</p>
+# Hi, I'm Ceren Sivri
+
+**Computer Engineering student focused on backend development, mobile applications, testing, and AI-supported systems.**
 
 <p align="center">
   <a href="mailto:cernsvr@gmail.com">
@@ -134,17 +134,6 @@ I enjoy building practical software systems across backend services, mobile inte
 - **HSBC FemPower** mentee, selected as one of 18 participants across Turkey.
 - Student at the **AI and Technology Academy**.
 
-## GitHub Stats
-
-<p align="center">
-  <img height="170" alt="Ceren's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=cerensvr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cerensvr&layout=compact&theme=tokyonight&hide_border=true">
-</p>
-
-<p align="center">
-  <img width="92%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=cerensvr&theme=tokyo-night&hide_border=true&area=true">
-</p>
-
 ## Contact
 
 <p>
@@ -157,8 +146,4 @@ I enjoy building practical software systems across backend services, mobile inte
   <a href="https://github.com/cerensvr">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-cerensvr-181717?style=flat-square&logo=github&logoColor=white">
   </a>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:14B8A6,50:2563EB,100:0F172A" alt="Footer wave">
 </p>
